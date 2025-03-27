@@ -50,5 +50,6 @@ Laser cooling is oscillating the fan, probably related to some feedback weight t
 
 
 Ran went successfully. 
-Experimented ended at 12:10
+Experimented ended at 12:10.
+
 Data is on /allen/scratch/OpenScope/Slap2/Data/787727/
