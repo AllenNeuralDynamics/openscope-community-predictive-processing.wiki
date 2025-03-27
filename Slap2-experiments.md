@@ -34,7 +34,7 @@ Paremeters fed to Bonsai:
 Real Imaging started at about 10:45
 
 We are imaging with SLAP2. 2 planes chosen 
-Layers 2/3 cell
+Layers 2/3 cell. We are approximately in V1, this is not precisely targeted in this experiment. 
 - on soma and proximal dendrites 
 - Dendrites in upper layers. 
 
