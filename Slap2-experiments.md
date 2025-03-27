@@ -47,3 +47,8 @@ Started experiment at 11:47
 We noticed light leak onto the data. this was expected given the set-up (we did not optimize it for this test). 
 
 Laser cooling is oscillating the fan, probably related to some feedback weight that need to be optimized. 
+
+
+Ran went successfully. 
+Experimented ended at 12:10
+Data is on /allen/scratch/OpenScope/Slap2/Data/787727/
