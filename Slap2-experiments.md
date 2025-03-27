@@ -42,3 +42,8 @@ Planes are chosen by eye.
 
 Signal is not very strong but we do see somas and dendrites. 
 Maedeh acquired reference stacks for online motion correction. 
+
+Started experiment at 11:47
+We noticed light leak onto the data. this was expected given the set-up (we did not optimize it for this test). 
+
+Laser cooling is oscillating the fan, probably related to some feedback weight that need to be optimized. 
