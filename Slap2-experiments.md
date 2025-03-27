@@ -12,6 +12,8 @@ Data is on /allen/scratch/OpenScope/Slap2/Data/769904/20250320025718
 
 First mouse experiment. This is a full integration test experiment to check for data integrity and develop processing pipeline for sharing. 
 
+Stimulus: https://github.com/AllenNeuralDynamics/openscope-community-predictive-processing/blob/90074dbff8ec7e6215d78f65160ba81775b2cbb0/src/Standard_oddball_slap2.bonsai
+
 Mouse id : 787727
 C57 wild type
 Injected with ASAP8 voltage indicator on January 29 2025 
