@@ -10,21 +10,33 @@ Data is on /allen/scratch/OpenScope/Slap2/Data/769904/20250320025718
 
 * 2025-03-27
 
-First mouse experiment. 
+First mouse experiment. This is a full integration test experiment to check for data integrity and develop processing pipeline for sharing. 
+
 Mouse id : 787727
 C57 wild type
 Injected with ASAP8 voltage indicator on January 29 2025 
 HPC injection  AAV 29.9 at 12:37 AM
 
+Started with mice at about 9:30
 Experiment done with Maedeh, Carter, Jerome. 
 
-Bonsai workflow set for 15min long. 
+Water leakage occurred initially that caused delays in imaging. 
+Andrew fixed it with Kwik Seal
 
-Baseline 480
-Mismatch 4
-Receptive field 6
+Bonsai workflow set for 15min long. 
+Paremeters fed to Bonsai: 
+* Baseline 480
+* Mismatch 4
+* Receptive field 6
+
+Real Imaging started at about 10:45
+
 We are imaging with SLAP2. 2 planes chosen 
 Layers 2/3 cell
 - on soma and proximal dendrites 
 - Dendrites in upper layers. 
-Planes are 
+
+Planes are chosen by eye. 
+
+Signal is not very strong but we do see somas and dendrites. 
+Maedeh acquired reference stacks for online motion correction. 
