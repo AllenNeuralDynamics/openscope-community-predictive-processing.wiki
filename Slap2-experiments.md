@@ -31,7 +31,7 @@ Paremeters fed to Bonsai:
 * Mismatch 4
 * Receptive field 6
 
-Real Imaging started at about 10:45
+Real imaging started at about 10:45
 
 We are imaging with SLAP2. 2 planes chosen 
 Layers 2/3 cell. We are approximately in V1, this is not precisely targeted in this experiment. 
