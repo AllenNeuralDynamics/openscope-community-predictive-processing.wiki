@@ -15,9 +15,9 @@ First mouse experiment. This is a full integration test experiment to check for 
 Stimulus: https://github.com/AllenNeuralDynamics/openscope-community-predictive-processing/blob/90074dbff8ec7e6215d78f65160ba81775b2cbb0/src/Standard_oddball_slap2.bonsai
 
 Mouse id : 787727
-C57 wild type
-Injected with ASAP8 voltage indicator on January 29 2025 
-HPC injection  AAV 29.9 at 12:37 AM
+* C57 wild type
+* Injected with ASAP8 voltage indicator on January 29 2025 
+* HPC injection  AAV 29.9 at 12:37 AM
 
 Started with mice at about 9:30
 Experiment done with Maedeh, Carter, Jerome. 
@@ -65,13 +65,11 @@ Stimulus has a full receptive field mapping code now pulling from a separate CSV
 Stimulus: https://github.com/AllenNeuralDynamics/openscope-community-predictive-processing/blob/30a4291398f5054fcb769db5d45e388f34dcbce2/src/Standard_oddball_slap2.bonsai
 
 Mouse id : 794237
-C57 wild type 
-Male
-born 01/7/2025 
-
-Injected with AAV virus to express iGluSnFR4 in V1 on 3/12
-More details:
-(pHp.eB) 5E12 ExP32222-hSyn-Flex-iGluSnFR4.v9601.NGR + 1E12 AAB.pHp.eB-CAG.Flex.NES.JRGECO1a.WPRE.SV40 + 6E8 AAV.php.eB-CamK|I0.4.Cre.SV40
+* C57 wild type 
+* Male
+* born 01/7/2025 
+* Injected with AAV virus to express iGluSnFR4 in V1 on 3/12
+* More details: (pHp.eB) 5E12 ExP32222-hSyn-Flex-iGluSnFR4.v9601.NGR + 1E12 AAB.pHp.eB-CAG.Flex.NES.JRGECO1a.WPRE.SV40 + 6E8 AAV.php.eB-CamK|I0.4.Cre.SV40
 
 Experiment done with Maedeh, Carter, Jerome, Kaspar
 
