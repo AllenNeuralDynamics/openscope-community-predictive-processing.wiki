@@ -92,7 +92,7 @@ on soma and proximal dendrites
 Dendrites in upper layers.
 Planes are chosen by eye.
 
-Signal is rather strong. We can clearly see somas and dendrites directly from iGluSnFR4 labelling. 
+Signal is very strong. We can clearly see somas and dendrites directly from iGluSnFR4 labelling. 
 
 Maedeh acquired reference stacks for online motion correction.
 
