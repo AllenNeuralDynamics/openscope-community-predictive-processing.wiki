@@ -53,3 +53,51 @@ Ran went successfully.
 Experimented ended at 12:10.
 
 Data is on /allen/scratch/OpenScope/Slap2/Data/787727/
+
+* 2025-04-03
+Longer mouse experiment. We are testing glutamate+voltage imaging for a 30 min long experiment. 
+Bonsai files was changed to have clean START and STOP logging in csv files. CSV also contains START and STOP of SLAP2 as well as SPACE BAR  frame number. 
+The DIO2 port is turned on when grating starts to provide accurate alignment to grating starts. 
+Stimulus has a full receptive field mapping code now pulling from a separate CSV files for all parameters. 
+
+Stimulus: https://github.com/AllenNeuralDynamics/openscope-community-predictive-processing/blob/30a4291398f5054fcb769db5d45e388f34dcbce2/src/Standard_oddball_slap2.bonsai
+
+Mouse id : 794237 
+C57 wild type 
+Male
+born 01/7/2025 
+Injected with ...
+
+Experiment done with Maedeh, Carter, Jerome, Kaspar
+
+Started setting up mice at about 9:50 
+
+Bonsai workflow set for 30min long. Paremeters fed to Bonsai:
+
+Baseline 960
+Mismatch 8
+Receptive field 6
+Real imaging started at about 10:00
+
+NOTE: We should check code for Baseline/Mismatch ratio to guarantee the right occurrence probability. 
+
+We are imaging with SLAP2. 
+2 planes chosen Layers 2/3 cell. 
+We are approximately in V1, this is not precisely targeted in this experiment.
+
+on soma and proximal dendrites
+Dendrites in upper layers.
+Planes are chosen by eye.
+
+Signal is not very strong but we do see somas and dendrites. 
+Maedeh acquired reference stacks for online motion correction.
+
+Started experiment at 11:47 
+We noticed light leak onto the data. 
+this was expected given the set-up (we did not optimize it for this test).
+
+Laser cooling is still oscillating the fan. Sounds slightly up every 20s (measured with watch), probably related to some feedback weight that need to be optimized.
+
+Ran went successfully. Experimented ended at XX:XX.
+
+Data is on /allen/scratch/OpenScope/Slap2/Data/794237/
