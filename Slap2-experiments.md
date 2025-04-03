@@ -43,7 +43,7 @@ Planes are chosen by eye.
 Signal is not very strong but we do see somas and dendrites. 
 Maedeh acquired reference stacks for online motion correction. 
 
-Started experiment at 11:47
+Started experiment at 10:47
 We noticed light leak onto the data. this was expected given the set-up (we did not optimize it for this test). 
 
 Laser cooling is oscillating the fan, probably related to some feedback weight that need to be optimized. 
@@ -96,7 +96,7 @@ Signal is very strong. We can clearly see somas and dendrites directly from iGlu
 
 Maedeh acquired reference stacks for online motion correction.
 
-Started experiment at XX:XX
+Started experiment at about 10:30
 
 Laser cooling is still oscillating the fan. Sounds slightly up every 20s (measured with watch), probably related to some feedback weight that need to be optimized. We expect this sound to be noticeable by mice. 
 
