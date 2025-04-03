@@ -96,7 +96,7 @@ Signal is very strong. We can clearly see somas and dendrites directly from iGlu
 
 Maedeh acquired reference stacks for online motion correction.
 
-Started experiment at about 10:30
+Started experiment at about 10:39
 
 Laser cooling is still oscillating the fan. Sounds slightly up every 20s (measured with watch), probably related to some feedback weight that need to be optimized. We expect this sound to be noticeable by mice. 
 
