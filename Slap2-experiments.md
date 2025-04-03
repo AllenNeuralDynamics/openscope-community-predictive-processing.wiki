@@ -93,6 +93,8 @@ Dendrites in upper layers.
 Planes are chosen by eye.
 Dendrites are drawn by hand in proximal and apical dendrites. 
 
+![image](https://github.com/user-attachments/assets/de50e8a6-617b-4bc5-9da8-5bd49f6b9288)
+
 Signal is very strong. We can clearly see somas and dendrites directly from iGluSnFR4 labelling. 
 
 Maedeh acquired reference stacks for online motion correction.
