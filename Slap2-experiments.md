@@ -91,12 +91,15 @@ We are approximately in V1, this is not precisely targeted in this experiment.
 on soma and proximal dendrites
 Dendrites in upper layers.
 Planes are chosen by eye.
+Dendrites are drawn by hand in proximal and apical dendrites. 
 
 Signal is very strong. We can clearly see somas and dendrites directly from iGluSnFR4 labelling. 
 
 Maedeh acquired reference stacks for online motion correction.
 
 Started experiment at about 10:39
+
+There seems to be clear evidence of regular activity that follows the timing of the stimuli. Probably stronger at the onset of the session. 
 
 Laser cooling is still oscillating the fan. Sounds slightly up every 20s (measured with watch), probably related to some feedback weight that need to be optimized. We expect this sound to be noticeable by mice. 
 
