@@ -55,7 +55,8 @@ Experimented ended at 12:10.
 Data is on /allen/scratch/OpenScope/Slap2/Data/787727/
 
 * 2025-04-03
-Longer mouse experiment. We are testing glutamate+voltage imaging for a 30 min long experiment. 
+Longer mouse experiment. We are testing glutamate imaging for a 30 min long experiment (no voltage labeling).
+
 Bonsai files was changed to have clean START and STOP logging in csv files. CSV also contains START and STOP of SLAP2 as well as SPACE BAR  frame number. 
 The DIO2 port is turned on when grating starts to provide accurate alignment to grating starts. 
 Stimulus has a full receptive field mapping code now pulling from a separate CSV files for all parameters. 
@@ -66,7 +67,9 @@ Mouse id : 794237
 C57 wild type 
 Male
 born 01/7/2025 
-Injected with ...
+Injected with AAV virus to express iGluSnFR4 in V1 on 3/12
+More details:
+(pHp.eB) 5E12 ExP32222-hSyn-Flex-iGluSnFR4.v9601.NGR + 1E12 AAB.pHp.eB-CAG.Flex.NES.JRGECO1a.WPRE.SV40 + 6E8 AAV.php.eB-CamK|I0.4.Cre.SV40
 
 Experiment done with Maedeh, Carter, Jerome, Kaspar
 
@@ -89,14 +92,13 @@ on soma and proximal dendrites
 Dendrites in upper layers.
 Planes are chosen by eye.
 
-Signal is not very strong but we do see somas and dendrites. 
+Signal is rather strong. We can clearly see somas and dendrites directly from iGluSnFR4 labelling. 
+
 Maedeh acquired reference stacks for online motion correction.
 
-Started experiment at 11:47 
-We noticed light leak onto the data. 
-this was expected given the set-up (we did not optimize it for this test).
+Started experiment at XX:XX
 
-Laser cooling is still oscillating the fan. Sounds slightly up every 20s (measured with watch), probably related to some feedback weight that need to be optimized.
+Laser cooling is still oscillating the fan. Sounds slightly up every 20s (measured with watch), probably related to some feedback weight that need to be optimized. We expect this sound to be noticeable by mice. 
 
 Ran went successfully. Experimented ended at XX:XX.
 
