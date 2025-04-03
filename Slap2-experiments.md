@@ -103,6 +103,11 @@ There seems to be clear evidence of regular activity that follows the timing of 
 
 Laser cooling is still oscillating the fan. Sounds slightly up every 20s (measured with watch), probably related to some feedback weight that need to be optimized. We expect this sound to be noticeable by mice. 
 
-Ran went successfully. Experimented ended at XX:XX.
+Ran went successfully. Experimented ended at 11:13.
+
+We saw a fair amount of activity throughout. 
+One issue occurred with our frame logging csv file. It ended 2 min in. We identified the bug in the code (a TakeUntil was left with a delay). 
+The grating should be still possible to align since we have all parameters of the orientations and a pulse is sent on Digital Port 2 of the bonsai card at the start of each grating along with start and stop of SLAP2 imaging on DO0 and D01.
+We confirmed in the file that those are present. 
 
 Data is on /allen/scratch/OpenScope/Slap2/Data/794237/
