@@ -55,6 +55,7 @@ Experimented ended at 12:10.
 Data is on /allen/scratch/OpenScope/Slap2/Data/787727/
 
 * 2025-04-03
+
 Longer mouse experiment. We are testing glutamate imaging for a 30 min long experiment (no voltage labeling).
 
 Bonsai files was changed to have clean START and STOP logging in csv files. CSV also contains START and STOP of SLAP2 as well as SPACE BAR  frame number. 
